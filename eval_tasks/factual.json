@@ -1,0 +1,26 @@
+[
+  {
+    "category": "factual",
+    "difficulty": "easy",
+    "prompt_text": "What is the time complexity of binary search on a sorted array, and why?",
+    "expected_output": "O(log n) — the search space halves each comparison."
+  },
+  {
+    "category": "factual",
+    "difficulty": "easy",
+    "prompt_text": "In one paragraph, what problem does HTTPS solve that HTTP does not?",
+    "expected_output": "Encryption in transit, integrity, and server authentication via TLS."
+  },
+  {
+    "category": "factual",
+    "difficulty": "medium",
+    "prompt_text": "Explain the difference between a process and a thread, and when you would prefer multiprocessing over threading in Python.",
+    "expected_output": "Threads share memory; processes don't. Prefer multiprocessing for CPU-bound work due to the GIL."
+  },
+  {
+    "category": "factual",
+    "difficulty": "hard",
+    "prompt_text": "Explain what the CAP theorem states and why a distributed system cannot simultaneously guarantee consistency, availability, and partition tolerance.",
+    "expected_output": "During a network partition a system must choose between consistency and availability; it cannot have both plus partition tolerance."
+  }
+]

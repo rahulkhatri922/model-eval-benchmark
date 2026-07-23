@@ -1,0 +1,32 @@
+[
+  {
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt_text": "Write a Python function that returns True if a string is a palindrome, ignoring case and non-alphanumeric characters.",
+    "expected_output": "A function using str.isalnum() filtering and a two-pointer or reversed-slice comparison."
+  },
+  {
+    "category": "coding",
+    "difficulty": "easy",
+    "prompt_text": "Given a list of integers, write a Python one-liner that returns a list of only the even numbers.",
+    "expected_output": "[x for x in nums if x % 2 == 0]"
+  },
+  {
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt_text": "Implement an LRU cache in Python with O(1) get and put. Explain your data-structure choices.",
+    "expected_output": "A dict for O(1) lookup plus a doubly linked list (or OrderedDict) for recency ordering."
+  },
+  {
+    "category": "coding",
+    "difficulty": "medium",
+    "prompt_text": "Write a SQL query to find the second-highest salary from an Employees(id, name, salary) table, handling ties correctly.",
+    "expected_output": "Uses DISTINCT with OFFSET/LIMIT or a subquery with MAX(salary) < (SELECT MAX ...)."
+  },
+  {
+    "category": "coding",
+    "difficulty": "hard",
+    "prompt_text": "Design and implement a rate limiter (token bucket) as a Python class safe for concurrent use. Discuss trade-offs.",
+    "expected_output": "A token-bucket with a lock, refill based on elapsed time, and discussion of burst vs. steady-rate behavior."
+  }
+]

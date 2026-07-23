@@ -1,0 +1,26 @@
+[
+  {
+    "category": "writing",
+    "difficulty": "easy",
+    "prompt_text": "Write a two-sentence product tagline for a note-taking app that emphasizes speed and privacy.",
+    "expected_output": ""
+  },
+  {
+    "category": "writing",
+    "difficulty": "medium",
+    "prompt_text": "Write a 150-word cover-letter opening paragraph for a backend engineer applying to a fintech startup, avoiding cliches.",
+    "expected_output": ""
+  },
+  {
+    "category": "writing",
+    "difficulty": "medium",
+    "prompt_text": "Rewrite this sentence to be clearer and more concise: 'Due to the fact that the deployment had failed, we were not able to proceed with the release as had been originally planned.'",
+    "expected_output": "A tighter version, e.g. 'The failed deployment blocked the planned release.'"
+  },
+  {
+    "category": "writing",
+    "difficulty": "hard",
+    "prompt_text": "Write the opening 120 words of a short story about a lighthouse keeper who receives a letter meant for someone who died decades ago. Establish mood without stating it outright.",
+    "expected_output": ""
+  }
+]

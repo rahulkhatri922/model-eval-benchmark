@@ -1,0 +1,32 @@
+[
+  {
+    "category": "reasoning",
+    "difficulty": "easy",
+    "prompt_text": "If a bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball, how much does the ball cost? Show your reasoning.",
+    "expected_output": "$0.05 (the ball is 5 cents; the bat is $1.05)."
+  },
+  {
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt_text": "Three switches outside a room control three bulbs inside; you may enter the room only once. Describe how to determine which switch controls which bulb.",
+    "expected_output": "Turn one on for a while then off, turn a second on, enter: lit=second, warm=first, cold-off=third."
+  },
+  {
+    "category": "reasoning",
+    "difficulty": "medium",
+    "prompt_text": "A store offers '30% off, then an extra 20% off the discounted price.' Is that the same as 50% off? Explain.",
+    "expected_output": "No — it is 44% off (0.7 x 0.8 = 0.56 of the original), not 50%."
+  },
+  {
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt_text": "You have 8 identical-looking coins; one is heavier. Using a balance scale only twice, how do you find the heavy coin? Prove it always works.",
+    "expected_output": "Split 3-3-2; weigh the two groups of 3, then narrow to a single weighing among 3 or 2."
+  },
+  {
+    "category": "reasoning",
+    "difficulty": "hard",
+    "prompt_text": "Explain the Monty Hall problem and why switching doors gives a 2/3 win probability.",
+    "expected_output": "Initial pick is 1/3; the host's reveal concentrates the remaining 2/3 onto the other door."
+  }
+]
