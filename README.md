@@ -1,5 +1,8 @@
 # 🏆 Model Evaluation Benchmark Dashboard
 
+[![CI](https://github.com/rahulkhatri922/model-eval-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/rahulkhatri922/model-eval-benchmark/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-e0b857.svg)](LICENSE)
+
 A full-stack dashboard for **benchmarking and comparing LLM outputs across
 standardized evaluation tasks** — a simplified, self-hostable take on what
 LMSYS Chatbot Arena and HumanEval do. Send each task to multiple models, have
